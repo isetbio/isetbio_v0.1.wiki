@@ -13,9 +13,9 @@ In this section, we will introduce how to setup the pre-commit hooks for ISETBIO
 At this stage, we assume that you have already got git (version 1.8.2 or later) running on your machine. If not, you could download it from here.
 In a command window (terminal), change current working directory to ISETBIO root folder and initialize (or re-initialize) git there. For example:
 
-`# Init git folder
-$ cd ~/isetbio
-$ git init`
+> # Init git folder
+> $ cd ~/isetbio
+> $ git init`
 
 ## Create Pre-commit Hooks
 
