@@ -10,4 +10,4 @@ Pointers to our related projects (frontend for sure, probably PTB, maybe RTB3 an
 
 This will need to be organized.
 
-[Commit Hooks](CommitHooks)
+## [Commit Hooks](CommitHooks)
