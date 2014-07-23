@@ -63,8 +63,8 @@ To add more testing functions, you could create a Matlab function with no output
 
 Notes
 --------------
-  * ** Only tested on mac**: This instruction is only tested on mac. It should also work on Linux machine. However, Windows machines might need some more hacks
-  * ** Bypass the pre-commit hook**: To avoid the auto unit test in some situation, you could use
+  * **Only tested on mac**: This instruction is only tested on mac. It should also work on Linux machine. However, Windows machines might need some more hacks
+  * **Bypass the pre-commit hook**: To avoid the auto unit test in some situation, you could use
 
  $ git commit --no-verify
 
