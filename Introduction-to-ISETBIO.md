@@ -70,7 +70,7 @@ The mesh plot in the inset of the figure above, depicts an (interpolated) 2D sli
 ### 6. Computing optical images
 The optical image of a scene can be computed using the **scene** and the **optical image** object as follows:
 ~~~
-oi = oiCompute(scene, oi)
+oi = oiCompute(scene, oi);
 ~~~  
 ![Figure_6](https://github.com/isetbio/isetbio/blob/dev/documentation/resources/ISETBIO%20FlowChartS_Segment6.png)
 This computation updates the _data_ field of the **optical image** object. The added _photon_ subfield represents the optical image of the scene as a multispectral image (276 x 276 x 101) of the irradiance photons. The _illuminance_ subfield contains the illuminance of the optical image. The data can be obtained using getter functions, as follows:
@@ -80,4 +80,4 @@ illuminanceImage = oiGet(oi, 'illuminance);
 ~~~
 The photon irradiance image is shown as a 3D slice plot above. Note that the number of photons in the region corresponding to the blue dot is greatly attenuated and that they are spatially spread out.
 
-An overview of the results can be obtained by contrasting various components of the optical image with their corresponding elements in the input scene. The bottom 2x2 montage in the figure above contrasts optical illuminance to scene luminance (top row), and optical RGB content to scene RGB content (bottom row). The necessary getter function calls are shown below each plot. Again, note how the blue dot is greatly diffused and attenuated in its intensity due to optical transfer function of the human eye.
+An overview of the results can be obtained by contrasting various components of the optical image with the corresponding quantities in the input scene. The bottom 2x2 montage in the figure above contrasts optical illuminance to scene luminance (top row), and optical RGB content to scene RGB content (bottom row). The necessary getter function calls are shown below each plot. Again, note how the blue dot is greatly diffused and attenuated in its intensity due to optical transfer function of the human eye.
