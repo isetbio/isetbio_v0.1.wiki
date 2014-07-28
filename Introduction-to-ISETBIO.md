@@ -29,7 +29,7 @@ energy = illuminantGet(illuminant, 'energy');
 
 Scenes can also be generated from custom RGB matrices using spectral characteristics of particular monitors or arbitrary spectral characteristics. In the following example, we first construct a (220 x 220 x 3) RGB matrix which defines a triplet of spatially-displaced red, green, and blue circular dots (see inset below), and then generate a scene from this matrix and the spectral characteristics of a SONY OLED monitor.
 ![Figure_2](https://github.com/isetbio/isetbio/blob/dev/documentation/resources/ISETBIO%20FlowChartS_Segment2.png)
-The resulting **scene** object represents this stimulus using a (220x220x101) multispectral image. The multispectral image has 101 spectral samples because the spectral power distributions of the SONY OLED monitor are specified at 101 wavelengths. We can obtain the multispectral scene data in units of photons as follows:
+The resulting **scene** object represents this stimulus using a (220x220x101) multispectral image. The multispectral image has 101 spectral samples because the spectral power distributions of the SONY OLED monitor are specified at 101 wavelengths. We can obtain the multispectral scene data (in units of photons/sec/nm/sr^2) as follows:
 ~~~
 photonRadiance = sceneGet(scene, 'photons');
 ~~~
