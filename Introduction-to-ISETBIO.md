@@ -65,7 +65,7 @@ OTF         = opticsGet(optics, 'otf data');
 wave        = opticsGet(optics, 'off wave');
 cyclesPerMM = opticsGet(optics, 'otf fx'); 
 ~~~
-An (interpolated) 2D slice through the full spatio-spectral function OTF(fx, 0, wave) is depicted as a mesh plot in the inset of the figure above.
+The mesh plot in the inset of the figure above, depicts an (interpolated) 2D slice through the full spatio-spectral function, OTF(:, 1, :).
 
 ### 6. Computing optical images
 The optical image of a scene can be computed using the **scene** and the **optical image** object as follows:
