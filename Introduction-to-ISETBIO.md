@@ -54,7 +54,7 @@ ISETBIO contains high level functions for describing the optics of different spe
 % Generate default human optics
 oi = oiCreate('human');
 ~~~
-The resulting **optical image** object is shown in the figure below. The _optics_ and _diffuser_ subfields contain information about various optical components, such as the focal length, the spectral optical transfer function, off-axis corrections, etc. The _data_ subfield contain the results of any computations performed on the scene using the defined optics.
+The resulting **optical image** object is shown in the figure below. The _optics_ and _diffuser_ subfields contain information about various optical components, such as the focal length, the spectral optical transfer function, off-axis corrections, the diffuser blur radius etc. The _data_ subfield contain the results of any computations performed on the scene using the defined optics.
 ![Figure_5](https://github.com/isetbio/isetbio/blob/dev/documentation/resources/ISETBIO%20FlowChartS_Segment5.png)
 We can access data in **optical image** objects using setter and getter functions, just as we did with **scene** objects. For example, the following code obtains the optical transfer function data. 
 ~~~
