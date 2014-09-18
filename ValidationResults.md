@@ -1,3 +1,3 @@
 
 ##  PTB vs ISETBIO 
-* [ PTB_vs_ISETBIO_Irradiance ]( http://npcottaris.github.io/ISETBIO_ValidationDocs/PTB_vs_ISETBIO/PTB_vs_ISETBIO_Irradiance_HTML/PTB_vs_ISETBIO_Irradiance.html) -    Validate ISETBIO irradiance computations by comparing to PTB-irradiance computations. 
+* [ PTB_vs_ISETBIO_Irradiance ]( http://npcottaris.github.io/isetbio/isetbio/PTB_vs_ISETBIO/PTB_vs_ISETBIO_Irradiance_HTML/PTB_vs_ISETBIO_Irradiance.html) -    Validate ISETBIO irradiance computations by comparing to PTB-irradiance computations. 
