@@ -1,3 +1,3 @@
 
-####  PTB vs. ISETBIO validations 
-* [ PTB_vs_ISETBIO_Irradiance ]( http://isetbio.github.io/isetbio/validationdocs/PTB_vs_ISETBIO/PTB_vs_ISETBIO_Irradiance_HTML/PTB_vs_ISETBIO_Irradiance.html) -    Validate ISETBIO irradiance computations by comparing to PTB-irradiance computations. 
+####  A skeleton validation script. Copy and adapt to your needs. 
+* [ validateSkeleton ]( http://isetbio.github.io/isetbio/validationdocs/SkeletonScript/validateSkeleton_HTML/validateSkeleton.html) -  Skeleton validation script with the minimal amount of code required. Copy and adapt to your needs.  
