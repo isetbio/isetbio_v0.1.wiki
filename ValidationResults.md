@@ -6,8 +6,7 @@ _This section contains validation scripts related to human eye computations._
 * [ validateHumanRetinalIlluminance580nm ]( http://isetbio.github.io/isetbio/validationdocs/HumanEye/validateHumanRetinalIlluminance580nm_HTML/validateHumanRetinalIlluminance580nm.html) -  Validate that a photon flux of 10^15 photons/cm^2/sec at 580 nm corresponds to a retinal illuminance of 590,000 photopic trolands.   
 
 ####  PTB vs. ISETBIO validations 
-_This section contains validation scripts that contrast ISETBIO to PTB computations.
-_ 
+_This section contains validation scripts that contrast ISETBIO to PTB computations._ 
 * [ PTB_vs_ISETBIO_Irradiance ]( http://isetbio.github.io/isetbio/validationdocs/PTB_vs_ISETBIO/PTB_vs_ISETBIO_Irradiance_HTML/PTB_vs_ISETBIO_Irradiance.html) -    Validate ISETBIO irradiance computations by comparing to PTB-irradiance computations. 
 
 ####  Skeleton validation scripts 
