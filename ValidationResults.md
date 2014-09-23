@@ -13,8 +13,8 @@ _This section contains a skeleton validation script that users can adapt to writ
 * [ validateSkeleton ]( http://isetbio.github.io/isetbio/validationdocs/SkeletonScript/validateSkeleton_HTML/validateSkeleton.html) -  Skeleton script containing the minimally required code. Copy and add your ISETBIO validation code.  
 
 ***
-#  Summary (23-Sep-2014 13:32:12) 
+#  Summary (23-Sep-2014 13:35:42) 
 * `[Runtime exception] PTB_vs_ISETBIO_Irradiance.m`
 * `[Outcome > tolerance] PTB_vs_ISETBIO_Colorimetry.m`
-* `[PASSED] validateHumanRetinalIlluminance580nm.m `
-* `[PASSED] validateSkeleton.m `
+* `[Validation passed] validateHumanRetinalIlluminance580nm.m `
+* `[Validation passed] validateSkeleton.m `
