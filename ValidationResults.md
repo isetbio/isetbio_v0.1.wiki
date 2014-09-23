@@ -16,7 +16,7 @@ _This section contains a skeleton validation script that users can adapt to writ
 ***
 Summary
 ***
-* [  1]. PTB_vs_ISETBIO_Irradiance:  **FAILED**
+* [  1]. `PTB_vs_ISETBIO_Irradiance`:  **FAILED**
 * [  2]. PTB_vs_ISETBIO_Colorimetry: PASSED
 * [  3]. validateHumanRetinalIlluminance580nm: PASSED
 * [  4]. validateSkeleton: PASSED
