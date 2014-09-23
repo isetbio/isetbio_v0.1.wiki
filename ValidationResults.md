@@ -15,9 +15,9 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Summary
-* `[FAILED] PTB_vs_ISETBIO_Irradiance.m  
+* `[FAILED] PTB_vs_ISETBIO_Irradiance.m`
 
-Reason: Undefined function or variable 'truef'. `
+  _Reason: Undefined function or variable 'truef'._ 
 * `[PASSED] PTB_vs_ISETBIO_Colorimetry.m `
 * `[PASSED] validateHumanRetinalIlluminance580nm.m `
 * `[PASSED] validateSkeleton.m `
