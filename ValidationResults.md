@@ -16,7 +16,7 @@ _This section contains a skeleton validation script that users can adapt to writ
 ***
 #  Summary
 * `[FAILED] .m  Reason: PTB_vs_ISETBIO_Irradiance `
-`[FAILED] .m  Reason: * `[PASSED] .m `
+`[FAILED] Undefined function or variable 'truef'..m  Reason: * `[PASSED] .m `
 `[PASSED] PTB_vs_ISETBIO_Colorimetry.m `
 * `[PASSED] .m `
 `[PASSED] validateHumanRetinalIlluminance580nm.m `
