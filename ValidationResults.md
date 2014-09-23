@@ -12,6 +12,7 @@ _This section contains validation scripts related to human eye computations._
 ####  z. Skeleton validation scripts 
 _This section contains a skeleton validation script that users can adapt to write their own validation scripts._ 
 * [ validateSkeleton ]( http://isetbio.github.io/isetbio/validationdocs/SkeletonScript/validateSkeleton_HTML/validateSkeleton.html) -  Skeleton script containing the minimally required code. Copy and add your ISETBIO validation code.  
+
 ***
 Summary
 ***
