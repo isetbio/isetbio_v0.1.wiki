@@ -14,11 +14,4 @@ _This section contains a skeleton validation script that users can adapt to writ
 * [ validateSkeleton ]( http://isetbio.github.io/isetbio/validationdocs/SkeletonScript/validateSkeleton_HTML/validateSkeleton.html) -  Skeleton script containing the minimally required code. Copy and add your ISETBIO validation code.  
 ***
 Summary
-***[3d]. : FAILED
 * [3d]. PTB_vs_ISETBIO_Irradiance: FAILED
-[3d]. : PASSED
-[3d]. PTB_vs_ISETBIO_Colorimetry: PASSED
-[3d]. : PASSED
-[3d]. validateHumanRetinalIlluminance580nm: PASSED
-[3d]. : PASSED
-[3d]. validateSkeleton: PASSED
