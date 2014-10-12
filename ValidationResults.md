@@ -11,9 +11,9 @@ _This section contains validation scripts related to human eye computations._
 * [ validateHumanRetinalIlluminance580nm ]( http://isetbio.github.io/isetbio/validationdocs/HumanEye/validateHumanRetinalIlluminance580nm_HTML/validateHumanRetinalIlluminance580nm.html) -  Validate that a photon flux of 10^15 photons/cm^2/sec at 580 nm corresponds to a retinal illuminance of 590,000 photopic trolands.   
 
 ####  3. Scene set/get operation validations 
-_This section contains validation scripts that test scene object operations.
+_This section contains scripts that validation various scene set/get operations.
 _ 
-* [ validateMacbethColorCheckerScene ]( http://isetbio.github.io/isetbio/validationdocs/Scene/validateMacbethColorCheckerScene_HTML/validateMacbethColorCheckerScene.html) -  Validate a scene depicting a Macbeth Color Checker illuminanted with D65 
+* [ validateSceneReIllumination ]( http://isetbio.github.io/isetbio/validationdocs/Scene/validateSceneReIllumination_HTML/validateSceneReIllumination.html) -  Validate changes in scene illuminant.  
 
 ####  z. Skeleton validation scripts 
 _This section contains a skeleton validation script that users can adapt to write their own validation scripts._ 
@@ -21,9 +21,9 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Validation run summary 
-Performed by **nicolas** from **manta.psych.upenn.edu** on **10-Oct-2014 18:08:53**
+Performed by **nicolas** from **manta.psych.upenn.edu** on **12-Oct-2014 13:09:34**
 * `[Validation passed] PTB_vs_ISETBIO_Irradiance.m `
 * `[Validation passed] PTB_vs_ISETBIO_Colorimetry.m `
 * `[Validation passed] validateHumanRetinalIlluminance580nm.m `
-* `[Validation passed] validateMacbethColorCheckerScene.m `
+* `[Validation passed] validateSceneReIllumination.m `
 * `[Validation passed] validateSkeleton.m `
