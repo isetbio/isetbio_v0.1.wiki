@@ -24,7 +24,9 @@
 
 **Adapting an ISETBIO script to a @UnitTest suitable validation script.** 
 
-Any ISETBIO script can be easily modified so that is suitable for management by a @UnitTest object. The following code block demonstrates how to do this. 
+Any ISETBIO script can be easily modified so that is suitable for management by a @UnitTest object. The following code blocks demonstrate how to do this. 
+
+* Generate an mfile named ''validateTheScript.m'' and copy the following code.
 
 ~~~
 function validateTheScript(runParams)
@@ -74,4 +76,19 @@ function [validationReport, validationFailedFlag, validationDataToSave] = ...
         % Plotting code goes here.
     end 
 end
+~~~
+
+* Add the following entry to the validateAll.m script (located in ISETBIOroot/validation).
+
+~~~
+
+unitTestOBJ.addProbe(...
+        'name',           'validate a script', ...                        % a name to identify this probe
+        'functionSectionName', 'X. some family of scripts', ...           % a section name to which validation script belongs to
+        'functionName',   'validateTheScript', ...                        % name of validation script to run
+        'functionParams',  struct(), ...                                  % struct with input arguments expected by the validation script
+        'onErrorReaction', onErrorReaction, ...                           % how to react on errors in the validation script. Options are 'CatchExcemption' or 'RethrowExcemption'
+        'showTheCode',     showCodeInPublishedReport, ...                 % If set to true, the published report will include the MATLAB code that was run
+        'generatePlots',   generatePlots ...
+    );
 ~~~
