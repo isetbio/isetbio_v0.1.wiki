@@ -8,8 +8,9 @@
 **Operation**
 
 1.  Initialize a @UnitTest object. This consists of two operations.
-   a) Specify run parameters (numeric tolerance, github wiki integration, ground truth data update etc.)
-   b) Obtain system info, such as matlab version, date, computer architecture, username, etc.
+
+* Specify run parameters (numeric tolerance, github wiki integration, ground truth data update etc.)
+* Obtain system info, such as matlab version, date, computer architecture, username, etc.
 
 2. Add validation probes (one per each validation script) to the @UnitTest object. 
    Adding a probe results in the following:
