@@ -12,4 +12,4 @@ This will need to be organized.
 
 ###[Commit Hooks](CommitHooks)
 ###[Introduction to ISETBIO](Introduction to ISETBIO)
-###[Validations](ValidationResults)
+###[Validations](ISETBIO Validation)
