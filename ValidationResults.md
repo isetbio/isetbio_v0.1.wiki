@@ -19,9 +19,9 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Validation run summary 
-Performed by **nicolas** from **manta.psych.upenn.edu** on **13-Oct-2014 17:39:21**
+Performed by **nicolas** from **manta.psych.upenn.edu** on **13-Oct-2014 17:40:59**
 * `[Validation passed] PTB_vs_ISETBIO_Irradiance.m `
 * `[Validation passed] PTB_vs_ISETBIO_Colorimetry.m `
 * `[Validation passed] validateHumanRetinalIlluminance580nm.m `
-* `[Validation failed] validateSceneReIllumination.m (report:Scene reflectance before and after re-illumination do not agree to 1e-16. Max diff: 1.78814e-07)`
+* `[Validation FAILED validateSceneReIllumination.m (Scene reflectance before and after re-illumination do not agree to 1e-16. Max diff: 1.78814e-07)`
 * `[Validation passed] validateSkeleton.m `
