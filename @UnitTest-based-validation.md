@@ -48,7 +48,7 @@ function [validationReport, validationFailedFlag, validationDataToSave] = ...
 
     %% Initialize validation return params. 
     %  The @UnitTest object expects these to be set. Here we initialize them
-    %  to their default values, but these should be modified according to
+    %  to their default values, but they should be modified according to
     %  the results produced.
     validationReport = 'Nothing to report.'; 
     validationFailedFlag = false; 
