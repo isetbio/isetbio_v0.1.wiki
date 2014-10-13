@@ -1,2 +1,2 @@
-###[Validation Approach](ValidationApproach)
+###[Validation Approach](@UnitTest-based validation)
 ###[Validation Results](ValidationResults)
