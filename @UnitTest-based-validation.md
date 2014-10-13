@@ -83,12 +83,12 @@ end
 ~~~
 
 unitTestOBJ.addProbe(...
-        'name',           'validate a script', ...                % a name to identify this probe
-        'functionSectionName', 'X. some family of scripts', ...   % a section name to which validation script belongs to
-        'functionName',   'validateTheScript', ...                % name of validation script to run
-        'functionParams',  struct(), ...                          % struct with input arguments expected by the validation script
-        'onErrorReaction', onErrorReaction, ...                   % how to react on errors in the validation script. Options are 'CatchExcemption' or 'RethrowExcemption'
-        'showTheCode',     showCodeInPublishedReport, ...         % If set to true, the published report will include the MATLAB code that was run
-        'generatePlots',   generatePlots ...
-    );
+ 'name',           'validate a script', ...                % a name to identify this probe
+ 'functionSectionName', 'X. some family of scripts', ...   % a section name to which validation script belongs to
+ 'functionName',   'validateTheScript', ...                % name of validation script to run
+ 'functionParams',  struct(), ...                          % struct with input arguments expected by the validation script
+ 'onErrorReaction', onErrorReaction, ...                   % how to react on errors in the validation script. Options are 'CatchExcemption' or 'RethrowExcemption'
+ 'showTheCode',     showCodeInPublishedReport, ...         % If set to true, the published report will include the MATLAB code that was run
+ 'generatePlots',   generatePlots ...
+);
 ~~~
