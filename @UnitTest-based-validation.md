@@ -16,7 +16,7 @@
 
 3. Instruct the @UnitTest object to contrast the data obtained by each probe to the data stored in a remotely hosted ground truth data set. If validation errors occur, notify the user and abort. If no validation errors occur, 
    * optionally update the remotely-hosted ground truth data set
-   * optionally push the publised results of each probe to isetbio's github wiki, available at https://github.com/isetbio/isetbio/wiki/ValidationResults
+   * optionally push the publised results of each probe to isetbio's github wiki (https://github.com/isetbio/isetbio/wiki/ValidationResults)
 
 
 
