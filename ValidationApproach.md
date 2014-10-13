@@ -1,10 +1,10 @@
 ### @UnitTest class - based validation approach.
 
-Main idea: A @UnitTest object is executing validations cripts (any script can be easily adapted to become a validation script suitable for management by the @UnitTest class. Will get to this in the next section) and is validating the generated data against a ground truth data set.
+**Main idea:** A @UnitTest object is executing ISETBIO validation scripts (the following section describes how to generate ISETBIO validation scripts suitable for management by @UnitTest objects), and is contrasting the generated data against a ground truth data set.
 
-The operation followed is as follows:
+**Operation**
 
-1. Initialize a @UnitTest object. This consists of two operations.
+1.  Initialize a @UnitTest object. This consists of two operations.
    a) Specify run parameters (numeric tolerance, github wiki integration, ground truth data update etc.)
    b) Obtain system info, such as matlab version, date, computer architecture, username, etc.
 
