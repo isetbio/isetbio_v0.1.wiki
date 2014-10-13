@@ -32,10 +32,14 @@ Adapting an ISETBIO script to a validation script.
 function validateTheScript(runParams)
 %
     % Call the validation script
-    [validationReport, validationFailedFlag, validationDataToSave] = theScript(runParams);
+    [validationReport, validationFailedFlag, validationDataToSave] = ...
+       theScript(runParams);
         
     % Update the parent @UnitTest object
-    UnitTest.updateParentUnitTestObject(validationReport, validationFailedFlag, validationDataToSave, runParams);
+    UnitTest.updateParentUnitTestObject(validationReport, ...
+                                       validationFailedFlag, ...
+                                       validationDataToSave, ...
+                                       runParams);
 end
 
 %% Skeleton validation script
