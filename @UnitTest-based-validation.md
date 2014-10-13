@@ -78,7 +78,7 @@ function [validationReport, validationFailedFlag, validationDataToSave] = ...
 end
 ~~~
 
-* Add the following entry to the validateAll.m script (located in ISETBIOroot/validation).
+* Add the following entry to the ''validateAll.m'' script (located in ISETBIOroot/validation).
 
 ~~~
 
