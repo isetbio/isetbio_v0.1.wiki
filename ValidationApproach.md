@@ -1,4 +1,4 @@
-@UnitTest class - managed validation.
+### @UnitTest class - based validation approach.
 
 Main idea: A @UnitTest object is executing validations cripts (any script can be easily adapted to become a validation script suitable for management by the @UnitTest class. Will get to this in the next section) and is validating the generated data against a ground truth data set.
 
