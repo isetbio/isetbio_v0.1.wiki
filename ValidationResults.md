@@ -19,7 +19,7 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Validation run summary 
-Performed by **nicolas** from **manta.psych.upenn.edu** on **13-Oct-2014 17:25:11**
+Performed by **nicolas** from **manta.psych.upenn.edu** on **13-Oct-2014 17:36:34**
 * `[Validation passed] PTB_vs_ISETBIO_Irradiance.m `
 * `[Validation passed] PTB_vs_ISETBIO_Colorimetry.m `
 * `[Validation passed] validateHumanRetinalIlluminance580nm.m `
