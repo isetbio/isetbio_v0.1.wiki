@@ -24,7 +24,7 @@
 
 **Adapting an ISETBIO script to a @UnitTest suitable validation script.** 
 
-Any ISETBIO script can be easily modified so that is suitable for management by a @UnitTest object. The following code snipet demonstrates how to do this.
+Any ISETBIO script can be easily modified so that is suitable for management by a @UnitTest object. The following code block demonstrates how to do this. 
 
 ~~~
 function validateTheScript(runParams)
