@@ -40,7 +40,6 @@ end
 
 %% Skeleton validation script
 function [validationReport, validationFailedFlag, validationDataToSave] = ...
-
     theScript(runParams)
 
     %% Initialize return params
