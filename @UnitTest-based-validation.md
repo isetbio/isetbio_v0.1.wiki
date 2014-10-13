@@ -1,4 +1,4 @@
-**Main idea:** A custom MATLAB object (@UnitTest) is executing ISETBIO validation scripts (the generation of ISETBIO validation scripts suitable for management by @UnitTest objects is described in section **Adapting an ISETBIO script to a @UnitTest suitable validation script**), and is contrasting the generated data against a ground truth data set. A script is validated if two conditions are satisfied:
+**Main idea:** A custom MATLAB object (@UnitTest) is executing ISETBIO validation scripts and is contrasting the generated data against a ground truth data set. A script is validated if two conditions are satisfied:
 
 * it passes any internally-defined validation tests and
 * the results it produces match those stored in the ground truth data set. 
