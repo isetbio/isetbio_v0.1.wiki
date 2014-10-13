@@ -46,7 +46,10 @@ end
 function [validationReport, validationFailedFlag, validationDataToSave] = ...
     theScript(runParams)
 
-    %% Initialize return params
+    %% Initialize validation return params. 
+    %  The @UnitTest object expects these to be set. Here we initialize them
+    %  to their default values, but these should be modified according to
+    %  the results produced.
     validationReport = 'Nothing to report.'; 
     validationFailedFlag = false; 
     validationDataToSave = struct();
