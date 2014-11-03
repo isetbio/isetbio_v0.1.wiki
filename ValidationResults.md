@@ -9,15 +9,11 @@ _This section contains validation scripts that contrast ISETBIO to PTB computati
 ####  2. Human eye computation validations 
 _This section contains validation scripts related to human eye computations._ 
 * [ validateHumanRetinalIlluminance580nm ]( http://isetbio.github.io/isetbio/validationdocs/HumanEye/validateHumanRetinalIlluminance580nm_HTML/validateHumanRetinalIlluminance580nm.html) -  Validate that a photon flux of 10^15 photons/cm^2/sec at 580 nm corresponds to a retinal illuminance of 590,000 photopic trolands.   
-* [ validateOTFandPupilSize ]( http://isetbio.github.io/isetbio/validationdocs/HumanEye/validateOTFandPupilSize_HTML/validateOTFandPupilSize.html) -  Validate the ISETBIO's OTF as a function of pupil size by comparing it to the Watson (2013) OTF model. 
+* [ validateOTFandPupilSize ]( http://isetbio.github.io/isetbio/validationdocs/HumanEye/validateOTFandPupilSize_HTML/validateOTFandPupilSize.html) -  Validate the OTF as a function of pupil size by comparing it to the OTFs 
 
 ####  3. Scene set/get operation validations 
 _This section contains scripts that validate various scene set/get operations._ 
 * [ validateSceneReIllumination ]( http://isetbio.github.io/isetbio/validationdocs/Scene/validateSceneReIllumination_HTML/validateSceneReIllumination.html) -  Validate changes in scene illuminant.  
-
-####  4. Optical Image validations 
-_This section contains scripts that validate various optical image operations._ 
-* [ validateDiffuser ]( http://isetbio.github.io/isetbio/validationdocs/OpticalImage/validateDiffuser_HTML/validateDiffuser.html) -  Script to validate diffuser operations.  
 
 ####  z. Skeleton validation scripts 
 _This section contains a skeleton validation script that users can adapt to write their own validation scripts._ 
@@ -25,11 +21,10 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Validation run summary 
-Performed by **nicolas** from **manta.PSYCH.UPENN.EDU** on **03-Nov-2014 10:55:14**
+Performed by **nicolas** from **Ithaka.local** on **03-Nov-2014 15:36:57**
 * `[Validation passed] PTB_vs_ISETBIO_Irradiance.m `
 * `[Validation passed] PTB_vs_ISETBIO_Colorimetry.m `
 * `[Validation passed] validateHumanRetinalIlluminance580nm.m `
 * `[Validation passed] validateOTFandPupilSize.m `
 * `[Validation passed] validateSceneReIllumination.m `
-* `[Validation passed] validateDiffuser.m `
 * `[Validation passed] validateSkeleton.m `
