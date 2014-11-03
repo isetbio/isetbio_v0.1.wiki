@@ -21,7 +21,7 @@ _This section contains a skeleton validation script that users can adapt to writ
 
 ***
 #  Validation run summary 
-Performed by **nicolas** from **Ithaka.lan** on **02-Nov-2014 19:50:52**
+Performed by **nicolas** from **Ithaka.lan** on **02-Nov-2014 20:50:27**
 * `[Validation passed] PTB_vs_ISETBIO_Irradiance.m `
 * `[Validation passed] PTB_vs_ISETBIO_Colorimetry.m `
 * `[Validation passed] validateHumanRetinalIlluminance580nm.m `
