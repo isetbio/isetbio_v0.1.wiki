@@ -15,3 +15,5 @@ In ISETBIO, the main entry for this physiological differential equation based co
 ### Comparison
 An analytic report for script from Fred Rieke can be found [here](http://isetbio.github.io/isetbio/cones/riekeConeAdaptation).
 The comparison between ISETBIO implementations and Rieke's original script can be found [here](http://isetbio.github.io/isetbio/cones/v_rieke/v_rieke). The disagreement is because derived formula is a little different for current computation. We will resolve this issue by discussing with Fred and compare the results with some real data.
+
+In ISETBIO, there are some other simpler cone adaptation model implemented in [coneAdapt](https://github.com/isetbio/isetbio/blob/rieke/cones/coneAdapt.m). Most of them are just for steady state response and we should compare and see how different they are.
