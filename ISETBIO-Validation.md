@@ -1,3 +1,3 @@
-###[@UnitTest - based validation framework](http://isetbio.github.io/isetbio/validationdocs/Color/v_Colorimetry/v_Colorimetry.html) -   Validate ISETBIO-based colorimetric computations by comparing to PTB-based colorimetric computations. 
+###[@UnitTest - based validation framework](http://isetbio.github.io/isetbio/validationdocs/Color/v_Colorimetry/v_Colorimetry.html). 
 
 ###[Validation Results](ValidationResults)
