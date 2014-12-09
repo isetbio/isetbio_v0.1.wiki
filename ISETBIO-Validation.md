@@ -1,3 +1,3 @@
-###[@UnitTest - based validation framework](http://isetbio.github.io/isetbio/validationdocs/UnitTestValidation/index.html)
+###[@UnitTest - based validation framework](http://isetbio.github.io/isetbio/validation.html)
 
 ###[Validation Results](ValidationResults)
