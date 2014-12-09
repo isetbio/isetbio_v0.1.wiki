@@ -1,3 +1,5 @@
-###[Validation documentation](http://isetbio.github.io/isetbio/validation.html)
+# isetbio: validation
 
-###[Validation Results](ValidationResults)
+###[documentation](http://isetbio.github.io/isetbio/validation.html)
+
+###[results](ValidationResults)
