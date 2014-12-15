@@ -21,7 +21,7 @@ _This section contains validation scripts related to human eye computations._
 
 ####  radiometry 
 _This section contains validation scripts for radiometry and related calculations._ 
-* [ v_IrradianceIsomerizations ]( http://isetbio.github.io/isetbio/validationdocs/radiometry/v_IrradianceIsomerizations/v_IrradianceIsomerizations.html) -  Validate ISETBIO-based irradiance/isomerization computations by comparing to PTB-based irradiance/isomerization computations. 
+* [ v_IrradianceIsomerizations ]( http://isetbio.github.io/isetbio/validationdocs/radiometry/v_IrradianceIsomerizations/v_IrradianceIsomerizations.html) -  Validate ISETBIO-based irradiance/isomerization computations by comparing 
 
 ####  scene 
 _This section contains validation scripts that relate color vision and colorimetry._ 
