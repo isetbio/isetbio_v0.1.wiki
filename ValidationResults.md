@@ -9,15 +9,15 @@ _This section contains validation scripts that relate color vision and colorimet
 _This section contains validation scripts for the isetbio cones structure and code._ 
 * [ v_Cones ]( http://isetbio.github.io/isetbio/validationdocs/cones/v_Cones/v_Cones.html) -  Test cone, lens and macular function calls. 
 
-####  exampleScripts 
-_This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
-* [ v_numericalPrecision ]( http://isetbio.github.io/isetbio/validationdocs/exampleScripts/v_numericalPrecision/v_numericalPrecision.html) -  Script assessing the effects of rounding at different numerical precisions. 
-* [ v_skeleton ]( http://isetbio.github.io/isetbio/validationdocs/exampleScripts/v_skeleton/v_skeleton.html) -  Skeleton script containing the minimally required code. Copy and add your ISETBIO validation code.  
-
 ####  human 
 _This section contains validation scripts related to human eye computations._ 
 * [ v_HumanRetinalIlluminance580nm ]( http://isetbio.github.io/isetbio/validationdocs/human/v_HumanRetinalIlluminance580nm/v_HumanRetinalIlluminance580nm.html) -  Validate that a photon flux of 10^15 photons/cm^2/sec at 580 nm corresponds to a retinal illuminance of 590,000 photopic trolands.   
 * [ v_OTFandPupilSize ]( http://isetbio.github.io/isetbio/validationdocs/human/v_OTFandPupilSize/v_OTFandPupilSize.html) -  Validate the ISETBIO's OTF as a function of pupil size by comparing it to the Watson (2013) OTF model. 
+
+####  optics 
+_This section contains validation scripts related to iset optical images._ 
+* [ v_diffuser ]( http://isetbio.github.io/isetbio/validationdocs/optics/v_diffuser/v_diffuser.html) -  Validate diffuser function of optical image calculations.  
+* [ v_oi ]( http://isetbio.github.io/isetbio/validationdocs/optics/v_oi/v_oi.html) -  Test optical image functions 
 
 ####  radiometry 
 _This section contains validation scripts for radiometry and related calculations._ 
