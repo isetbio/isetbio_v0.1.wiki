@@ -17,6 +17,7 @@ _This section contains validation scripts related to human eye computations._
 ####  optics 
 _This section contains validation scripts related to iset optical images._ 
 * [ v_diffuser ]( http://isetbio.github.io/isetbio/validationdocs/optics/v_diffuser/v_diffuser.html) -  Validate diffuser function of optical image calculations.  
+* [ v_oi ]( http://isetbio.github.io/isetbio/validationdocs/optics/v_oi/v_oi.html) -  Test optical image functions 
 
 ####  radiometry 
 _This section contains validation scripts for radiometry and related calculations._ 
