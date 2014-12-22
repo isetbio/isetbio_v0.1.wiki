@@ -25,7 +25,8 @@ _This section contains validation scripts for radiometry and related calculation
 * [ v_IrradianceIsomerizations ]( http://isetbio.github.io/isetbio/validationdocs/radiometry/v_IrradianceIsomerizations/v_IrradianceIsomerizations.html) -  Validate ISETBIO-based irradiance/isomerization computations by comparing 
 
 ####  scene 
-_This section contains validation scripts that relate color vision and colorimetry._ 
+_This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
 * [ v_sceneExamples ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneExamples/v_sceneExamples.html) -  Illustrate and test the types of synthetic scenes. 
 * [ v_sceneFromRGB ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneFromRGB/v_sceneFromRGB.html) -  Illustrates and test how isetbio can create a scene from an rgb data file using the sceneFromFile function. 
+* [ v_sceneHCCompress ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneHCCompress/v_sceneHCCompress.html) -  Validate hyperspectral scene data and compression 
 * [ v_sceneReIllumination ]( http://isetbio.github.io/isetbio/validationdocs/scene/v_sceneReIllumination/v_sceneReIllumination.html) -  Validate changes in scene illuminant.  
