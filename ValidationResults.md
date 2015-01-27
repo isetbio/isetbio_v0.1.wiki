@@ -34,4 +34,3 @@ _This section contains example validation script that demonstrate different feat
 ####  valtemp 
 _This section contains example validation script that demonstrate different features of the @UnitTest framework._ 
 * [ v_tempHCCompress ]( http://isetbio.github.io/isetbio/validationdocs/valtemp/v_tempHCCompress/v_tempHCCompress.html) -  Validate hyperspectral scene data and compression 
-* [ v_xLoadMatfile ]( http://isetbio.github.io/isetbio/validationdocs/valtemp/v_xLoadMatfile/v_xLoadMatfile.html) -  Loads a matfile to mimic data produced by v_tempHCCompression 
