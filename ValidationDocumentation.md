@@ -2,7 +2,7 @@
 
 To run UnitTest-based validations, users need to clone the UnitTestToolbox repository, located at:
 https://github.com/isetbio/UnitTestToolbox.git
-and make sure that the UnitTestToolbox location is added to Matlab's path.
+and to make sure that the UnitTestToolbox location is added to Matlab's path.
 
 
 Before running any UnitTest-based validations, users need to execute the `setIsetbioUnitTestPreferencesTemplate().m` file, which is found in the `$isetbioRootPath/validation` directory. Typically, this file needs to be executed only once.
