@@ -9,6 +9,6 @@ Ground truth data sets for 'FULL' validations are not part of the isetbio reposi
 
 * `alternateFullDataDir`
 
-field of the p-struct (in setIsetbioUnitTestPreferencesTemplate().m), to the location where the 'FULL' ground truth data set reside.
+field, in setIsetbioUnitTestPreferencesTemplate, to the location where the 'FULL' ground truth data set reside.
 
 For more information about running UnitTest-based validations, please see https://github.com/isetbio/UnitTestToolbox/wiki
