@@ -1,4 +1,4 @@
-Before running any UnitTest-based validations users need to configure the options for the isetbioValidation project. This is done by adapting the `setIsetbioUnitTestPreferencesTemplate().m` file found in $isetbioRoot/validation.
+Before running any UnitTest-based validations users need to configure certain options for the isetbioValidation project. This is done by adapting the `setIsetbioUnitTestPreferencesTemplate().m` file found in $isetbioRoot/validation.
 
 The following fields need to match your local isetbio configuration:
 * clonedWikiLocation
