@@ -1,6 +1,10 @@
-Before running any UnitTest-based validations users need to execute the `setIsetbioUnitTestPreferencesTemplate().m` file. Typically, this needs to run only once.
+Before running any UnitTest-based validations users need to execute the `setIsetbioUnitTestPreferencesTemplate().m` file. Typically, this file needs to execute only once.
 
-There are two main types of validations: 'FAST' and 'FULL'. Ground truth data for 'FAST' validation are part of the the isetbio repository. Ground truth data for 'FULL' validattions are not part of the isetbio repository but can be obtained by emailing either brainard@psych.upenn.edu or cottaris@sas.upenn.edu . To run 'FULL' validation runs, users should update the 
+There are two main types of validations:
+* 'FAST' 
+* 'FULL' 
+
+Ground truth data for 'FAST' validation are part of the the isetbio repository. Ground truth data for 'FULL' validattions are not part of the isetbio repository but can be obtained by emailing either brainard@psych.upenn.edu or cottaris@sas.upenn.edu . To run 'FULL' validation runs, users should update the 
 
 * `alternateFullDataDir`
 
