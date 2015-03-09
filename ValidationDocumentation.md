@@ -1,4 +1,4 @@
-Before running any UnitTest-based validations users need to execute the `setIsetbioUnitTestPreferencesTemplate().m` file, which is found in the `$isetbio/validation` directory. Typically, this file needs to be executed only once.
+Before running any UnitTest-based validations, users need to execute the `setIsetbioUnitTestPreferencesTemplate().m` file, which is found in the `$isetbio/validation` directory. Typically, this file needs to be executed only once.
 
 There are two main types of validations:
 * 'FAST', performed by running 'validateFastAll'
