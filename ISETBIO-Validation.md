@@ -1,2 +1,2 @@
-##  [Documentation](http://isetbio.github.io/isetbio/pages/isetbioValidationDoc.html)
+##  [Documentation](ValidationDocumentation)
 ##  [Validation reports](ValidationResults)
