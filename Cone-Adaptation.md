@@ -3,7 +3,7 @@ This document describe current model for the outer segment membrane currents of 
 
 ### Model Architecture
 The model can be mathematically characterized by a set of differential equations.
-<p align="center"><img src="http://isetbio.github.io/isetbio/cones/differential%20equations.png"> </p>
+<p align="center"><img src="http://isetbio.github.io/isetbio_v0.1/cones/differential%20equations.png"> </p>
 
 The detailed explanation for each equation and the default values for the parameters can be found [here](http://isetbio.github.io/isetbio/cones/adaptation%20model%20-%20rieke.pdf).
 
