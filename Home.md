@@ -1,16 +1,1 @@
-# Welcome to the isetbio wiki!
-
-Some nice text about what the isetbio project is about will go here
-
-# Related projects
-
-Pointers to our related projects (frontend for sure, probably PTB, maybe RTB3 and Andy Lin's modified PBRT) will go here.
-
-# Documentation
-
-This will need to be organized.
-
-###[Commit Hooks](CommitHooks)
-###[Introduction to ISETBIO](Introduction to ISETBIO)
-###[ISETBIO Validation](ISETBIO Validation)
-###[ISETBIO Tutorials](Tutorials)
+# This is an archival repository that contains an early version of isetbio.  You do not want to be using this version.  You want to be using the repository at https://github.come/isetbio/isetbio.  Go there now.  
